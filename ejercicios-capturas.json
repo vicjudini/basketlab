@@ -1,0 +1,916 @@
+[
+{
+"id": "cp01",
+"name": "Bartzokas Drill: Close Out Defense With Rotations",
+"category": "Defensa",
+"tags": [
+"Defensa",
+"Closeout",
+"Rotaciones",
+"4c3"
+],
+"description": "A nice drill that coach Georgios Bartzokas of Olympiacos showed in a clinic. It is 4 on 3 +1 who rotates. In this drill the team works both offense and defense with 1 close out and rotation. After that you can include 2 transitions (3 courts total). The players switch roles and then you can make the substitutions.",
+"d": {
+"pos": {
+"1": "top",
+"2": "rw",
+"3": "lw",
+"4": "rb",
+"x1": "350,500",
+"x2": "350,330",
+"x3": "230,200",
+"x4": "520,260"
+},
+"ball": "1",
+"ph": [
+[
+"1>3",
+"x3.200,340"
+],
+[
+"3~lc@40",
+"x3.130,200",
+"x4.470,190",
+"x1.430,330"
+],
+[
+"3>2@-30",
+"x2.470,330",
+"x3.350,400"
+]
+],
+"caps": [
+"x2 passes to O1. O1 passes to O3. X3 close out to O3. X4 tries to be in front of O4.",
+"X3 sends O3 to the base line. X4 stops the drive. X1 runs to be between O4&O2.",
+"If O3 passes to O2. X2 goes to O3. X3 goes to O1. And we have our rotations.",
+"After that we have 2 transitions. 3 courts total."
+]
+},
+"by": ""
+},
+{
+"id": "cp02",
+"name": "Shell Defense Progressions",
+"category": "Defensa",
+"tags": [
+"Defensa",
+"Shell",
+"Progresiones"
+],
+"description": "In this diagram and embedded video we do not through all the phases of our shell defense for a full breakdown. I believe you will find at least one golden nugget to incorporate into your version of shell defense. We run a gap style of defense, but the structure of the drill will translate to any type of defense you may play. Phases: 1. Pass on Command 2. Drive & Kick 3. Cut & Return 4. Trap & Rotate - Flat, Hold & X 5. Live - 4 Stops. Actions to cover: Pin Down Screen, Back Screen, X Screen, Flare Screen.",
+"d": {
+"pos": {
+"1": "top",
+"2": "rw",
+"3": "lw",
+"4": "rb",
+"5": "lb",
+"x1": "350,380",
+"x2": "500,300",
+"x3": "200,300",
+"x4": "440,210",
+"x5": "260,210"
+},
+"ball": "1",
+"ph": [
+[
+"1>2",
+"x1.320,350",
+"x2.540,330",
+"x3.230,280",
+"x4.400,190",
+"x5.300,200"
+],
+[
+"2~rs@30",
+"x2.495,400",
+"x1.420,330"
+],
+[
+"2>3",
+"x1.300,310",
+"x3.150,330"
+]
+],
+"caps": [
+"Phase 1 - Pass on Command: the ball is moved on the command and defenders adjust shoulder to shoulder with their teammates, to the position of the pass.",
+"Phase 2 - Drive & Kick: a new player rolls the ball out and closes out while the remaining defenders sprint to help.",
+"Phase 3 - Cut & Return: move the ball around the perimeter and players must cut from the weak side and return to their original spot. Work on defending the basket cut after passing.",
+"Phase 4 - Trap & Rotate: a new player rolls the ball out and closes out while the remaining defenders sprint to help."
+]
+},
+"by": ""
+},
+{
+"id": "cp03",
+"name": "Post Defense Drill",
+"category": "Defensa",
+"tags": [
+"Defensa",
+"Poste",
+"1c1"
+],
+"description": "This is a drill to work on defensive positioning for post players.",
+"d": {
+"pos": {
+"1": "top",
+"2": "rw",
+"3": "lw",
+"4": "rb",
+"x1": "500,205"
+},
+"ball": "1",
+"ph": [
+[
+"1>2",
+"x1.470,200"
+],
+[
+"2>1",
+"1>3",
+"x1.330,190"
+],
+[
+"4-lb@-40",
+"x1.265,190"
+]
+],
+"caps": [
+"The ball is passed to the wing. The post defender goes from high side to 3/4 position. If you front the post, you can work on that here as well.",
+"The ball is swung to the opposite wing and the defender gets to help side.",
+"The offensive post flashes to the block and the defender bumps him and gets physical with him. Once the ball gets thrown into the offense, it is live 1 on 1.",
+"Live 1 on 1."
+]
+},
+"by": ""
+},
+{
+"id": "cp04",
+"name": "KO Defense Drill",
+"category": "Defensa",
+"tags": [
+"Defensa",
+"Bloqueos",
+"Flare",
+"Stagger"
+],
+"description": "This is a drill that works on defending several screens: flare, stagger and down. You can practice defending these screens in whatever way your defense is designed.",
+"d": {
+"pos": {
+"1": "350,520",
+"2": "rs",
+"3": "ls",
+"4": "215,370",
+"5": "485,370",
+"x1": "350,470",
+"x2": "rs",
+"x3": "ls",
+"x4": "270,330",
+"x5": "430,330"
+},
+"ball": "1",
+"ph": [
+[
+"4#215,385",
+"5#485,385",
+"2-rim@60",
+"3-rim@-60"
+],
+[
+"4.230,190",
+"5.470,190"
+],
+[
+"2#400,330",
+"5#300,330",
+"3-rs@50"
+]
+],
+"caps": [
+"The 4 and the 5 set flare screens for the 2 and the 3, who wheel to the basket. The 4 and the 5 sink defensively to protect the rim.",
+"The 2 and the 5 set a stagger for the 3.",
+"The 4 sets a down screen for the 2 and play is live when the 1 either hits the 3 or the 2 with a pass.",
+"Live."
+]
+},
+"by": ""
+},
+{
+"id": "cp05",
+"name": "Diamond Defense Drill",
+"category": "Defensa",
+"tags": [
+"Defensa",
+"Bloqueos",
+"Screen the screener"
+],
+"description": "This is a patterned drill that works on your screen-the-screener defense. No matter how you defend off-ball screens, you can practice that defense in this drill.",
+"d": {
+"pos": {
+"1": "top",
+"2": "rw",
+"3": "lw",
+"4": "rb",
+"x1": "350,500",
+"x2": "540,370",
+"x3": "190,380",
+"x4": "430,240"
+},
+"ball": "1",
+"ph": [
+[
+"1>2",
+"4#250,260",
+"3-rb@50"
+],
+[
+"1#350,300",
+"4-320,340@40",
+"2>4"
+],
+[
+"4>1@-30",
+"3#430,230",
+"2-lb@-60"
+]
+],
+"caps": [
+"The 1 swings the ball to the 2 and the 4 back screens for the 3, who cuts to the ball-side block.",
+"The 1 then down screens for the 4, who receives a pass from the 2.",
+"The 4 swings the ball to the 1 and the pattern continues with a back screen.",
+"The 4 down screens for the 3 and the pattern continues to go until everyone has completed all of the spots perfectly."
+]
+},
+"by": ""
+},
+{
+"id": "cp06",
+"name": "Slot Drive Rotation Defense Drill",
+"category": "Defensa",
+"tags": [
+"Defensa",
+"Ayudas",
+"Rotaciones"
+],
+"description": "This works on help and rotations of your defense when giving up a slot drive to the rim.",
+"d": {
+"pos": {
+"1": "ls",
+"2": "rw",
+"3": "lw",
+"4": "350,420",
+"5": "rb",
+"x1": "260,430",
+"x2": "485,170",
+"x3": "150,300",
+"x4": "410,360",
+"x5": "350,215"
+},
+"ball": "1",
+"ph": [
+[
+"1~rim@-30",
+"x5.300,200",
+"x3.250,290",
+"x4.470,260",
+"x2.430,200"
+]
+],
+"caps": [
+"The defense starts on the side of the offense. The offensive player drives it to the rim. 3 cannot stop the ball because he is defending the same-side corner and must get to his man. The 5 steps over in help and the 2 steps inside of the 5 to take him away. The 4 is playing free safety, reading the eyes of the offensive player trying to get a steal. He would take whoever the ball is passed to first and the 2 would take the other offensive player."
+]
+},
+"by": ""
+},
+{
+"id": "cp07",
+"name": "Shell Defense Drill",
+"category": "Defensa",
+"tags": [
+"Defensa",
+"Shell"
+],
+"description": "A drill to introduce the base concepts of your defense. There are multiple rules that you can have in shell. Here are some ones that we have used: 1. Passing and cutting - no screens of any kind. 2. Off-ball screens allowed. 3. All types of screens allowed. 4. 2 or 3 stops in a row to get out. 5. No paint touches allowed. 6. No offensive rebounds allowed. 7. Get a stop in 30 total seconds. Shot clock pauses after every stop. If the offense scores, the shot clock resets to 30. 8. Perfect stops - cannot make any sort of mistake.",
+"d": {
+"pos": {
+"1": "rs",
+"2": "rw",
+"3": "lw",
+"4": "lb",
+"x1": "450,350",
+"x2": "520,260",
+"x3": "290,190",
+"x4": "250,330"
+},
+"ball": "1",
+"ph": [],
+"end": "Defense plays shell against the pass and cut of the offense."
+},
+"by": ""
+},
+{
+"id": "cp08",
+"name": "4 on 3 Defense Drill",
+"category": "Defensa",
+"tags": [
+"Defensa",
+"Rotaciones",
+"Comunicación",
+"4c3"
+],
+"description": "This is a drill that works on rotating, communication, and competitiveness. The 3 defenders have to find a way to get a stop to get out of the drill. Once they do so, 3 new players are put in on defense.",
+"d": {
+"pos": {
+"1": "rs",
+"2": "rw",
+"3": "lw",
+"4": "ls",
+"x1": "450,350",
+"x2": "520,270",
+"x3": "290,190"
+},
+"ball": "1",
+"ph": [],
+"end": "The 3 defenders have to find a way to get a stop to get out of the drill."
+},
+"by": ""
+},
+{
+"id": "cp09",
+"name": "Defense Automatic: Under = Rescreen",
+"category": "Defensa",
+"tags": [
+"Defensa",
+"Bloqueo directo",
+"Automatismos"
+],
+"description": "Automatic option for when the defense goes under a ball screen. Offense will immediately go right into rescreen and attack the advantage gained. Check out the blog post for a full breakdown on Building Automatics Into Your Offense.",
+"d": {
+"pos": {
+"1": "rs",
+"2": "lw",
+"3": "rw",
+"4": "ls",
+"5": "top",
+"x1": "390,260",
+"x5": "330,330"
+},
+"ball": "1",
+"ph": [
+[
+"5#430,370",
+"1~ls@30"
+],
+[
+"1~le@-40",
+"5#330,340"
+]
+],
+"caps": [
+"Whenever the defense goes under a ball screen, rescreen.",
+"Attack the advantage gained by the rescreen.",
+"Attack."
+]
+},
+"by": ""
+},
+{
+"id": "cp10",
+"name": "Defense Automatic: Switch = Boomerang",
+"category": "Defensa",
+"tags": [
+"Defensa",
+"Bloqueo directo",
+"Cambios"
+],
+"description": "Automatic option for whenever the defense switches a ball screen, offense immediately goes into boomerang action by swinging the ball back to the ball handler in order to take advantage of the mismatch.",
+"d": {
+"pos": {
+"1": "rs",
+"4": "ls",
+"5": "top",
+"2": "lw",
+"3": "rw",
+"x1": "390,260",
+"x5": "280,330"
+},
+"ball": "1",
+"ph": [
+[
+"5#440,375",
+"1~re@-30"
+],
+[
+"1>4",
+"5.250,300"
+]
+],
+"caps": [
+"Whenever the defense switches a ball screen, boomerang action.",
+"Swing the ball back to the ball handler.",
+"Attack mismatch."
+]
+},
+"by": ""
+},
+{
+"id": "cp11",
+"name": "Switching Defense (Ball Screen)",
+"category": "Defensa",
+"tags": [
+"Defensa",
+"Cambios",
+"Bloqueo directo"
+],
+"description": "Blog Post: Georgios Bartzokas - 9 Rules of Switching Defense.",
+"d": {
+"pos": {
+"1": "ls",
+"2": "rw",
+"3": "rs",
+"4": "lc",
+"5": "top",
+"x1": "260,400",
+"x2": "480,170",
+"x3": "560,330",
+"x4": "220,150",
+"x5": "330,370"
+},
+"ball": "1",
+"ph": [
+[
+"5#300,400",
+"1~re@-30",
+"x1.380,330",
+"x5.330,300"
+]
+],
+"caps": [
+"x1 press off and switch over, x5 hedge in switch, x3 has to zone up, x2 ready to help if 5 get the quick pass.",
+"x1 press off and switch over, x5 hedge in switch, x4 doesn't deny on 4, x2 ready to help if 5 get the quick pass."
+]
+},
+"by": ""
+},
+{
+"id": "cp12",
+"name": "Communication Drill: 3v3 Flex Screen Defense",
+"category": "Defensa",
+"tags": [
+"Defensa",
+"Comunicación",
+"Flex",
+"3c3"
+],
+"description": "This continuous 3v3 drill teaches the defense to defend the flex action using different roles with different communication responsibilities. The drill will be repeated three times so each defensive player has an opportunity to practice each part. 3 calls the screen and provides help. 2 goes over the cross screen on the baseline and communicates when matched back up. 1 communicates the down screen and opens up to allow 3 to get through the screen. 3 informs 1 when he is through the screen and matched up.",
+"d": {
+"pos": {
+"1": "top",
+"2": "lc",
+"3": "rb",
+"x1": "330,350",
+"x2": "100,200",
+"x3": "260,200"
+},
+"ball": "1",
+"ph": [
+[
+"1>2@-20",
+"2>1",
+"1>3"
+],
+[
+"3#215,150",
+"2-rim@60",
+"x2.280,170"
+],
+[
+"1#215,285",
+"3-rs@60"
+]
+],
+"caps": [
+"1 passes to 2 in the corner. 2 passes back to 1 on the wing. 1 passes to the coach.",
+"x2 forces 2 over the screen from 3. x3 jams the cutter (2) to by time for x2 to get through. x1 is in help.",
+"1 screens for 3. x1 opens up to let x3 through the gap. Coach passes to 3.",
+"2 cuts across the lane and players repeat drill."
+]
+},
+"by": ""
+},
+{
+"id": "cp13",
+"name": "LA Lakers - ICE Defense 3-on-3 Drill",
+"category": "Defensa",
+"tags": [
+"Defensa",
+"ICE",
+"Bloqueo directo",
+"3c3"
+],
+"description": "Continuity defensive drill from Luke Walton and the Los Angeles Lakers from their 2016 Training Camp. This drill works on side pick and roll defense where the defense looks to Ice/Blue/Push/Down, depending on your terminology. The on-ball defender adjusts their stance to be on the top hip of the ball handler. Goal is to prevent the ball handler from using the ball screen to get to the middle, keeping the ball on the sideline/baseline on the pass and follow action. On the throwback to the screener, the on-ball defender works for a lock and trail.",
+"d": {
+"pos": {
+"1": "lw",
+"4": "lb",
+"5": "rb",
+"x1": "150,330",
+"x4": "270,200",
+"x5": "450,200"
+},
+"ball": "1",
+"ph": [
+[
+"1>4",
+"1-rb@30",
+"x1.260,200",
+"x5.350,220"
+],
+[
+"4>1",
+"4~lc@-40"
+]
+],
+"caps": [
+"1 passes to 4. 1 follows his pass. 4 fakes the handoff. x1 mirrors 1. x5 drops to the mid-line.",
+"4 passes to 1. 4 passes and follows into a ball-screen for 1. On the pass, x1 jumps to the ball-handler's top hip to force the ball baseline working on stance in ICE defense. x4 drops. 1 takes a dribble or two and throwback to 4.",
+"1 sprints into a handoff with 4. x1 lock-&-trail. 1 passes back to top.",
+"Offense turns to defense. Defense gets off court and rotate new players. 5 & x5 stay on court. Same drill but on other side of floor."
+]
+},
+"by": ""
+},
+{
+"id": "cp14",
+"name": "3-on-3 Flow - Competitive Conditioning",
+"category": "Preparación física",
+"tags": [
+"Transición",
+"Condición física",
+"Competitivo",
+"3c3"
+],
+"description": "3-on-3 Flow (aka Flow Ball) is another one of our team favorites. Credit goes to @John_Leonzo for this fastbreak conditioner. We love it for a variety of reasons, but mostly for its emphasis on defensive transition and uptempo offense. We have adapted the following scoring rules: 1) Play to 15 using 2's and 3's. 2) Player who scores game winner must validate with a made free throw. 3) Should the player miss, team score returns to 11 and play resumes.",
+"d": {
+"court": "full",
+"pos": {
+"1": "250,280",
+"2": "250,180",
+"3": "250,380",
+"x1": "150,280",
+"x2": "150,180",
+"x3": "150,380"
+},
+"ball": "1",
+"ph": [],
+"end": "Team 1 starts on offense and team 2 on defense. Play out the possession. Upon change of possession, team 1 gets back. Meanwhile, any team member of x2 gets the ball and goes! Joined by the team 2's next two players in line along the baseline. Emphasize offensive board coverage (OBC), fastbreak and motion principles."
+},
+"by": ""
+},
+{
+"id": "cp15",
+"name": "5 Minute Competitive Shooting Drill",
+"category": "Tiro",
+"tags": [
+"Tiro",
+"Competitivo",
+"Condición física"
+],
+"description": "1 starts at coach's box/sideline and sprints into a wing 18 foot jump shot. 1 backpedals three times and sprints into a corner 3-pointer. 1 sprints through the key to opposite corner back up to the coach's box/sideline and turns and sprints for an 18-footer from the wing. 1 backpedals three times and then sprints for a corner 3. Repeat this pattern until player has shot 16 shots. To make it competitive put a time limit on it and number of makes as a goal.",
+"d": {
+"pos": {
+"1": "650,420"
+},
+"ball": "1",
+"ph": [
+[
+"1-rw@30"
+],
+[
+"1.rc"
+],
+[
+"1-lw@50"
+],
+[
+"1.lc"
+]
+],
+"caps": [
+"1st shot: sprint into a wing 18-foot jump shot.",
+"2nd shot: backpedal three times and sprint into a corner 3-pointer.",
+"3rd shot: sprint through the key to the opposite wing for an 18-footer.",
+"4th shot: backpedal three times and sprint for a corner 3."
+],
+"end": "Repeat this pattern until the player has shot 16 shots."
+},
+"by": ""
+},
+{
+"id": "cp16",
+"name": "Plus 7 Shooting",
+"category": "Tiro",
+"tags": [
+"Tiro",
+"Competitivo",
+"Constancia"
+],
+"description": "Want to boost your players' shooting range and consistency? This drill is perfect for developing both, helping athletes become more confident and reliable shooters from anywhere on the court. Each make is +1 point. Each miss is -1 point. Once you reach +7, move to the next spot. If your score drops to -3 at any point, move back one spot. The goal is to complete all five spots in under 3 minutes. Begin in the corner. Goal: finish in under 3 minutes.",
+"d": {
+"pos": {
+"1": "rc",
+"2": "rim",
+"3": "ft"
+},
+"ball": "1",
+"ph": [
+[
+"1-rs"
+],
+[
+"1-top"
+],
+[
+"1-ls"
+],
+[
+"1-lc"
+]
+],
+"caps": [
+"Spot 1 (corner): 1 make is +1, 1 miss is -1. Goal 7 makes at each spot under 3 minutes.",
+"Spot 2.",
+"Spot 3.",
+"Spot 4."
+],
+"end": "Spot 5. R = rebounder, P = passer."
+},
+"by": ""
+},
+{
+"id": "cp17",
+"name": "SSG: Help & Rotate (3v3 to 4v4)",
+"category": "Defensa",
+"tags": [
+"Defensa",
+"Ayudas",
+"Juego reducido"
+],
+"description": "Small Sided Game that is perfect for your preseason workouts. It teaches so many concepts in one drill, primarily for defense but also develops offensive habits as well. 1 dribbles around the inside cone while x1 runs around the outside cone. The defense must help and rotate.",
+"d": {
+"pos": {
+"1": "rs",
+"2": "rc",
+"3": "lw",
+"4": "ls",
+"x1": "560,430",
+"x2": "600,230",
+"x3": "330,200",
+"x4": "260,330"
+},
+"ball": "1",
+"ph": [
+[
+"1~rim@-50",
+"x1.500,300",
+"x3.310,230",
+"x4.290,270"
+]
+],
+"caps": [
+"1 dribbles around the inside cone while x1 runs around the outside cone. The defense must help and rotate.",
+"The defense helps and rotates."
+]
+},
+"by": ""
+},
+{
+"id": "cp18",
+"name": "SSG: Cone Help Contest",
+"category": "Defensa",
+"tags": [
+"Defensa",
+"Ayudas",
+"Juego reducido",
+"Conos"
+],
+"description": "Small Sided Game perfect for off-season player development workouts. Move the cones to work on finishing from different angles. Have defenders work on contesting without fouling. A drill that translates exactly to game situations. Variations: Wing Drive, Seam Drive, Baseline Drive.",
+"d": {
+"pos": {
+"1": "rs",
+"x1": "rw"
+},
+"ball": "1",
+"ph": [
+[
+"1~rim@40",
+"x1.rb"
+],
+[
+"1~rc@-40",
+"x1.rs"
+]
+],
+"caps": [
+"Wing Drive.",
+"Seam Drive.",
+"Baseline Drive."
+]
+},
+"by": ""
+},
+{
+"id": "cp19",
+"name": "4 Red Drill",
+"category": "Técnica individual",
+"tags": [
+"Pase",
+"Seguridad de balón",
+"Condición física",
+"5c5"
+],
+"description": "In this diagram and embedded video we look at a drill for fundamentals and conditioning. The offense is not allowed to shoot, and must possess the ball for 3 minutes total. Every turnover, they run a conditioning penalty. It can be a grueling drill, but teaches maximum ball security. Five on five drill with the ball starting in the half court circle. Offense - Has unlimited dribbles. Screening and cutting are permitted. Defense - Complete denial with their job being to make the offense turn the ball over. There are no fouls and they are encouraged to hold and grab to promote toughness. It is one team against everyone else. The offense cannot shoot the ball and should follow 'Motion High & Wide' principles. They must run three minutes off the clock. Every time they commit a turnover, they have to run an eight sidelines in 30 seconds, and the clock picks back up where it left off. Towards the end of the drill the coaching staff can throw a 6th defender into the mix to make the drill even more challenging. POPs: -Get down hill with your dribble to the middle -Pivot through the pressure -Power position -Pass away from the defense -Hard COP and COD cuts -Catch with two hands on two feet -Use permanent pivot",
+"d": {
+"pos": {
+"1": "350,540",
+"2": "610,300",
+"3": "130,190",
+"4": "60,330",
+"5": "350,200",
+"x1": "350,490",
+"x2": "580,350",
+"x3": "180,230",
+"x4": "120,360",
+"x5": "350,250"
+},
+"ball": "1",
+"ph": [],
+"end": "Five on five: offense cannot shoot and must keep the ball 3 minutes; every turnover = conditioning penalty."
+},
+"by": ""
+},
+{
+"id": "cp20",
+"name": "3 on 2 Help Coming Drill",
+"category": "Transición",
+"tags": [
+"Transición",
+"Ayudas",
+"3c2",
+"Competitivo"
+],
+"description": "In this diagram and embedded video we look at a drill or game structure that is very competitive, and focuses mostly on transition situations. This drill is very versatile and can be used for fundamentals and pressing details as well. Our players love this drill, as well as our coaching staff. Teams are divided into equal numbers, usually 6-10 players. Six is the minimum to be played with. One ball is needed and it starts at half court in the middle. Description: 3 on 2, Help Coming. When the offense crosses half court the defense can run their third defender into the game. He must touch the center circle before playing. On a make or a missed shot rebounded by the defense, the offense switches to defense and begins pressing. When the new offense passes half court the drill cycles again, making it continuous. Game is to 21. Losers run an eight in 30. POPs: -Tandem defense -Shot selection -Finish off two feet -Communicate to defender running on late -Use this drill to police habits you want in your program, assigning coaches to watch for a few different things, calling a turnover for: jump passes, 1 handed passes, purposeless dribbles, failure to peek, lollipop passes, double bounce passes, and subtracting points for failure to contest, failure to block out, failure to chin a rebound, etc. Charges taken are worth 5 points",
+"d": {
+"pos": {
+"1": "top",
+"2": "rw",
+"3": "lw",
+"x3": "300,300",
+"x5": "400,200"
+},
+"ball": "1",
+"ph": [
+[
+"1~350,330@20",
+"2.560,250",
+"3.140,250"
+],
+[
+"1>3",
+"x3.250,300",
+"x5.380,230"
+]
+],
+"caps": [
+"3 on 2: the ball starts at half court in the middle.",
+"When the offense crosses half court the third defender runs into the game.",
+"Help is coming."
+]
+},
+"by": ""
+},
+{
+"id": "cp21",
+"name": "Close Out & Contest Drill",
+"category": "Defensa",
+"tags": [
+"Defensa",
+"Closeout",
+"Rebote"
+],
+"description": "In today's diagram and embedded video we look at a defensive drill. I like this drill as a change of pace to use instead of shell defense during the team defense block in our practice plan. Drill begins with an offense and defense on both wings with a coach in the middle. The coach passes the ball to either side and the defense works on closing out and sprinting to the mid line. We are working on the proper footwork both the closeout as well as the sprint to help position. The coach can dribble at a defender, which triggers the defender to leave his chest in the gap and then recover out when the coach picks up his dribble or passes the ball. The first phase of the drill has the coach yell 'shot' which triggers the offense to shoot the ball. The defender must contest to the face of the ball and then rebound. The final phase has the coach yelling 'live' which indicated the coach can shoot, pass or dribble.",
+"d": {
+"pos": {
+"2": "lw",
+"3": "rw",
+"x2": "ls",
+"x3": "rs"
+},
+"ball": "3",
+"ph": [
+[
+"3>2",
+"x2.150,350",
+"x3.470,360"
+],
+[
+"2*",
+"x2.140,330"
+]
+],
+"caps": [
+"Drill begins with an offense and defense on both wings with a coach in the middle. The coach passes the ball to either side and the defense works on closing out and sprinting to the mid line.",
+"The coach can dribble at a defender, which triggers the defender to leave his chest in the gap and then recover out. Phase 1: coach yells 'shot'. Phase 2: coach yells 'live'."
+]
+},
+"by": ""
+},
+{
+"id": "cp22",
+"name": "Koufos Rebounding Drill",
+"category": "Defensa",
+"tags": [
+"Rebote",
+"Defensa",
+"5c5"
+],
+"description": "In this diagram and embedded video we look at one of our staple drills to improve our team rebounding, with both offensive and defensive rebounds. We discuss the setup of the drill, and touch on the technique we teach our players regarding rebounding. Teams of the 5 players, one team on offense (in 5 spots around the arc) and the other on defense, matched up to the offense with a foot in the paint. Coach starts with the ball perimeter to shoot and create rebounds. Live five on five drill. One player on the outside raises his hand to signify he will not be crashing, so it's 4 on 5 with an advantage to the defense. Whichever team doesn't get the rebound runs a down and back in 10 seconds, if they don't get back before the horn, they have to do push-ups.",
+"d": {
+"pos": {
+"1": "150,340",
+"2": "560,420",
+"3": "350,500",
+"4": "60,150",
+"5": "640,200",
+"x1": "260,300",
+"x2": "440,330",
+"x3": "350,380",
+"x4": "290,210",
+"x5": "420,210"
+},
+"ball": "3",
+"ph": [
+[
+"3*",
+"x4.320,200",
+"x5.400,190",
+"x1.280,260",
+"x2.420,290"
+]
+],
+"caps": [
+"Coach shoots from the perimeter with the five offensive players around the arc and the defenders matched up with a foot in the paint.",
+"Live five on five for the rebound."
+],
+"end": "Whichever team doesn't get the rebound runs a down and back in 10 seconds."
+},
+"by": ""
+},
+{
+"id": "cp23",
+"name": "One More Shooting Drill",
+"category": "Tiro",
+"tags": [
+"Tiro",
+"Pase extra",
+"Competitivo"
+],
+"description": "Run with 4 or 5 perimeter spots depending on your offensive style/personnel. Great to use as a practice finisher with two competing teams. Count the number of makes in a specified time or to a certain number. Teach players to make that 'one more' pass with a variety of shooting locations.",
+"d": {
+"pos": {
+"1": "350,170",
+"2": "lw",
+"3": "ls",
+"4": "rs",
+"5": "rw"
+},
+"ball": "2",
+"ph": [
+[
+"2>3"
+],
+[
+"3>4"
+],
+[
+"4>5"
+],
+[
+"5>1"
+],
+[
+"1*"
+]
+],
+"caps": [
+"2 passes to 3.",
+"3 passes to 4.",
+"4 passes to 5.",
+"5 makes the 'one more' pass to 1.",
+"1 shoots. Rotate and repeat with different shooting locations."
+],
+"end": "Count the makes in a specified time or to a certain number."
+},
+"by": ""
+}
+]
