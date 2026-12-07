@@ -1,6 +1,6 @@
 /* BasketLab · service worker: permite abrir la app sin conexión.
    Cambia CACHE cuando quieras forzar que los dispositivos descarguen de nuevo los archivos base. */
-const CACHE='basketlab-v33';
+const CACHE='basketlab-v34';
 const CORE=['./','./index.html','./manifest.webmanifest','./icon-192.png','./icon-512.png','./apple-touch-icon.png'];
 const CDN=/^https:\/\/(cdnjs\.cloudflare\.com|cdn\.jsdelivr\.net|fonts\.googleapis\.com|fonts\.gstatic\.com)\//;
 const NEVER=/^https:\/\/([a-z0-9-]+\.)?(googleapis\.com|accounts\.google\.com|google\.com|youtube\.com|ytimg\.com|youtube-nocookie\.com|googlevideo\.com)\//;
